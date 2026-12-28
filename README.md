@@ -8,7 +8,7 @@ This repository hosts the unified **`NBA-Street-Launcher.zip`** (`NBA Street.exe
 ## 🛡️ Live VirusTotal Multi-Engine Report (Always Up To Date)
 Every release — **plus an automated daily re-analysis cron** — submits `NBA-Street-Launcher.zip` directly to **[VirusTotal](https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection)** (58 independent antivirus engines including Bitdefender, Kaspersky, CrowdStrike, Malwarebytes, ESET, SentinelOne, Sophos, and Microsoft) and updates the live badge above:
 
-- **Live VirusTotal Result:** **`1 / 58` engines flagged** (`57` clean · verified `2026-12-27 15:13 UTC`)
+- **Live VirusTotal Result:** **`1 / 58` engines flagged** (`57` clean · verified `2026-12-28 18:50 UTC`)
 - **Verify Package Live on VirusTotal.com:** [https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection](https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection)
 - **Package File:** `NBA-Street-Launcher.zip` (`62,856,624` bytes) · **SHA-256:** `04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b`
 
