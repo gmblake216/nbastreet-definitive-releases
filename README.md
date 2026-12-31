@@ -6,9 +6,9 @@
 This repository hosts the unified **`NBA-Street-Launcher.zip`** (`NBA Street.exe` + official Authenticode-signed Python runtime) Windows launcher and Ed25519-signed, AES-256-GCM encrypted release patch assets.
 
 ## 🛡️ Live VirusTotal Multi-Engine Report (Always Up To Date)
-Every release — **plus an automated daily re-analysis cron** — submits `NBA-Street-Launcher.zip` directly to **[VirusTotal](https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection)** (68 independent antivirus engines including Bitdefender, Kaspersky, CrowdStrike, Malwarebytes, ESET, SentinelOne, Sophos, and Microsoft) and updates the live badge above:
+Every release — **plus an automated daily re-analysis cron** — submits `NBA-Street-Launcher.zip` directly to **[VirusTotal](https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection)** (66 independent antivirus engines including Bitdefender, Kaspersky, CrowdStrike, Malwarebytes, ESET, SentinelOne, Sophos, and Microsoft) and updates the live badge above:
 
-- **Live VirusTotal Result:** **`1 / 68` engines flagged** (`67` clean · verified `2026-12-30 16:15 UTC`)
+- **Live VirusTotal Result:** **`1 / 66` engines flagged** (`65` clean · verified `2026-12-31 16:12 UTC`)
 - **Verify Package Live on VirusTotal.com:** [https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection](https://www.virustotal.com/gui/file/04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b/detection)
 - **Package File:** `NBA-Street-Launcher.zip` (`62,856,624` bytes) · **SHA-256:** `04c7dd83357194040e603912886dd57c9f3665aef6ed318edb4ab36bc92fbf3b`
 
